@@ -1,0 +1,17 @@
+### [[Previous Step|Step 1]]
+
+# Clone Project
+
+### Clone the Solution
+
+The first step is to clone the project into a new folder.
+
+```git clone https://github.com/gunjandatta/sprest-vue-starter my-project```
+
+### Remove Repository Reference
+
+We don't need a reference to the starter project, so we will remove the .git hidden directory.
+
+```rm -r my-project/.git```
+
+### [[Next Step|Step 3]]
