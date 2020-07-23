@@ -20,4 +20,8 @@
 
 Install the required libraries using your preferred method. You can reference [npm](https://www.npmjs.com/) to search for the available libraries.
 
+```
+npm i
+```
+
 ### [[Next Step|Step 4]]
