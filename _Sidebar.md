@@ -1,5 +1,5 @@
-- [[Solution Overview|Step 1]]
-- [[Clone Project|Step 2]]
+- [[Clone Project|Step 1]]
+- [[Solution Overview|Step 2]]
 - [[Solution Configuration|Step 3]]
 - [[Configure Project|Step 4]]
 - [[Build Solution|Step 5]]

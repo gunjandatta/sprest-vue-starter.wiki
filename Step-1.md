@@ -1,41 +1,15 @@
-# Solution Overview
+# Clone Project
 
-### Overview
+### Clone the Solution
 
-This starter solution will contain all of the basic libraries and build configuration files for creating SharePoint solutions utilizing the BootStrap library included in the [gd-sprest-bs](https://github.com/gunjandatta/sprest-bs) library and [gd-sprest-bs-vue](https://github.com/gunjandatta/sprest-bs-vue) vue templates.
+The first step is to clone the project into a new folder.
 
-### Configuration
+```git clone https://github.com/gunjandatta/sprest-vue-starter my-project```
 
-#### Global Variables (src/strings.ts)
+### Remove Repository Reference
 
-The `strings.ts` file contains the static values referenced by the code.
+We don't need a reference to the starter project, so we will remove the .git hidden directory.
 
-#### SharePoint Assets (src/cfg.ts)
-
-The 'cfg.ts' file contains the information related to the SharePoint assets (Lists, Fields, Content Types, User Custom Actions & WebParts) created by the solution.
-
-### Source Code
-
-#### Main Entry (src/index.ts)
-
-The entry point of the solution.
-
-#### Components (src/components)
-
-The components directory contains a basic example.
-
-#### Views (src/views)
-
-The router has been configured load views.
-
-#### Store (src/store.ts)
-
-The app store has been configured, but doesn't contain any data.
-
-### Assets
-
-#### Content Editor WebPart (assets/index.html)
-
-A content editor webpart to display the solution. The `index.html` template contains the element to render the application to and the source reference. This design will allow us to control and make changes to new/existing solutions.
+```rm -r -Force my-project/.git```
 
 ### [[Next Step|Step 2]]
