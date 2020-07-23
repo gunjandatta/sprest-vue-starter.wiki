@@ -10,7 +10,7 @@
  */
 export default {
     // The element id in assets/index.html
-    AppElementId: "project-app",
+    AppElementId: "app",
 
     // Referenced by src/index.ts to set the global variable
     GlobalVariable: "MyProject",
