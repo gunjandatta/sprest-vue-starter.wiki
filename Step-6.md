@@ -23,7 +23,7 @@ The first step is to create a classic wiki or webpart page. Go to the "Pages" li
 
 The global variable name was defined in the ```src/strings.ts``` file.
 
-```MyProject.Configuration.addToPage("/clientsideassets/solution/test.aspx");```
+```MyProject.Configuration.addToPage("/clientsideassets/solution/demo.aspx");```
 
 ![Add Solution](images/add-solution.png)
 
